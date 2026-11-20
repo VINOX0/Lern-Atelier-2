@@ -162,10 +162,10 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [] 60 Minuten ISC2 CC Lernmaterial bearbeitet
-- [] 60 Minuten an Ethical Hacking Cisco Course
-- [] Overthewire.org Natas weiter kommen
-- [] An meiner Webseite weiter arbeiten
+- [x] 60 Minuten ISC2 CC Lernmaterial bearbeitet
+- [x] 60 Minuten an Ethical Hacking Cisco Course
+- [x] Overthewire.org Natas weiter kommen
+- [x] An meiner Webseite weiter arbeiten
 
 
 #### Tagesreflexion
@@ -175,6 +175,24 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
+
+Heute lief das Arbeiten an Natas überraschend gut, weil ich bei einem Level erst nach mehreren Versuchen verstanden habe, wie die Webseite die Eingaben verarbeitet. Dieses Ausprobieren hat mir mehr gebracht als das reine Lesen von Lernmaterial. Schwieriger war es, nach dem Cisco-Kurs wieder konzentriert an meiner Webseite zu arbeiten, weil ich gedanklich noch bei den Sicherheitsthemen war. Ich habe gemerkt, dass ich bei anspruchsvollen Aufgaben besser vorankomme, wenn ich sie früh am Tag mache. Das möchte ich in der Planung der nächsten Tage berücksichtigen.
+
+### Planung 27.11.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] 60 Minuten ISC2 CC Lernmaterial bearbeitet
+- [ ] 60 Minuten Ethical Hacking Cisco Course
+- [ ] 60 Minuten Foundational C# Certification: nächstes Modul bearbeiten
+
 
 
 ## Lernperiode Reflexion
