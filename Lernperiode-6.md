@@ -193,7 +193,16 @@ Beispiele:
 - [ ] 60 Minuten Ethical Hacking Cisco Course
 - [ ] 60 Minuten Foundational C# Certification: nächstes Modul bearbeiten
 
+#### Tagesreflexion
 
+Heute lief das Lernen für das ISC2 CC am Morgen gut, weil ich mich frisch und konzentriert gefühlt habe. Dass ich die anspruchsvollen Aufgaben früh am Tag erledige, hat sich also gelohnt. Beim Cisco Kurs ist mir aufgefallen, dass sich viele Inhalte mit dem ISC2-Stoff überschneiden. Dadurch konnte ich einiges schneller einordnen. Schwieriger war das C#-Modul, weil meine Konzentration nach den Theorieblöcken nachgelassen hat. In Zukunft möchte ich zwischendurch eine praktische Aufgabe einbauen, damit ich länger fokussiert bleibe.
+
+### Planung 04.12.2026
+
+- [ ] 60 Minuten ISC2 CC Lernmaterial bearbeitet
+- [ ] 60 Minuten Ethical Hacking Cisco Course
+- [ ] 45 Minuten Natas: nächstes Level gelöst
+- [ ] 60 Minuten Foundational C# Certification: nächstes Modul bearbeiten
 
 ## Lernperiode Reflexion
 <!--
