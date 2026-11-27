@@ -189,9 +189,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] 60 Minuten ISC2 CC Lernmaterial bearbeitet
-- [ ] 60 Minuten Ethical Hacking Cisco Course
-- [ ] 60 Minuten Foundational C# Certification: nächstes Modul bearbeiten
+- [x] 60 Minuten ISC2 CC Lernmaterial bearbeitet
+- [x] 60 Minuten Ethical Hacking Cisco Course
+- [x] 60 Minuten Foundational C# Certification: nächstes Modul bearbeiten
 
 #### Tagesreflexion
 
