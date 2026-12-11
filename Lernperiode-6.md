@@ -208,10 +208,20 @@ Heute lief das Lernen für das ISC2 CC am Morgen gut, weil ich mich frisch und k
 Am Morgen ISC2 CC lief gut. Ich war ausgeruht und konnte mich richtig gut konzentrieren die schweren Sachen mache ich echt besser gleich früh. Im Cisco-Kurs ist mir aufgefallen, dass viel vom ISC2 Stoff wieder vorkam. Das hat geholfen, ich musste weniger nachschlagen und bin schneller durchgekommen.
 
 ### Planung 11.12.2026
-- [ ] 60 Min Ethical Hacking Cisco Course
-- [ ] 45 Min Natas: nächstes Level lösen
-- [ ] 45 Min Foundational C#: nächstes Modul
-- [ ] 30 Min Wochenrückblick + Tagesreflexion schreiben
+- [x] 60 Min Ethical Hacking Cisco Course
+- [x] 45 Min Natas: nächstes Level lösen
+- [x] 45 Min Foundational C#: nächstes Modul
+- [x] 30 Min Wochenrückblick + Tagesreflexion schreiben
+
+### Tagesreflexion
+Heute habe ich alle vier Punkte erledigt. Den Cisco-Kurs habe ich wieder an den Anfang gelegt. Wie letzte Woche hat es sich bewährt, das Anspruchsvollste zu machen, solange ich noch frisch bin. Bei Natas bin ich ein Level weitergekommen. Das C#-Modul war kürzer geplant als letzte Woche und hat trotzdem gereicht.
+
+### Planung 18.12.2026
+- [] 60 Min Ethical Hacking Cisco Course
+- [] 45 Min Natas: nächstes Level lösen
+- [] 45 Min an meiner Website arbeiten
+- [] 30 Min Wochenrückblick + Tagesreflexion schreiben
+
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
