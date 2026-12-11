@@ -217,10 +217,10 @@ Am Morgen ISC2 CC lief gut. Ich war ausgeruht und konnte mich richtig gut konzen
 Heute habe ich alle vier Punkte erledigt. Den Cisco-Kurs habe ich wieder an den Anfang gelegt. Wie letzte Woche hat es sich bewährt, das Anspruchsvollste zu machen, solange ich noch frisch bin. Bei Natas bin ich ein Level weitergekommen. Das C#-Modul war kürzer geplant als letzte Woche und hat trotzdem gereicht.
 
 ### Planung 18.12.2026
-- [] 60 Min Ethical Hacking Cisco Course
-- [] 45 Min Natas: nächstes Level lösen
-- [] 45 Min an meiner Website arbeiten
-- [] 30 Min Wochenrückblick + Tagesreflexion schreiben
+- [ ] 60 Min Ethical Hacking Cisco Course
+- [ ] 45 Min Natas: nächstes Level lösen
+- [ ] 45 Min an meiner Website arbeiten
+- [ ] 30 Min Wochenrückblick + Tagesreflexion schreiben
 
 ## Lernperiode Reflexion
 <!--
